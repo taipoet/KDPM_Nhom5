@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_province-select</name>
+   <tag></tag>
+   <elementGuidId>b3db8442-5cbc-4546-be44-3257caac2c53</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'province-select']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#province-select</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>#province-select</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>37cd510b-c121-4449-8665-ae401ec523ab</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>province-select</value>
+      <webElementGuid>7be96625-ae14-4add-bbf6-446912c9d20f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>tinh_tp</value>
+      <webElementGuid>759fa674-f2dc-4f79-a65d-d80e93e927e0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>form-control</value>
+      <webElementGuid>669d473b-1ae3-4fe8-9be2-f3190aa3b0dd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                    -- Chọn Tỉnh/Thành phố --
+                </value>
+      <webElementGuid>f7f68c77-625f-41bb-8c0f-b14ba7f4b857</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-f626913d3353b2d9300a8ef7785d1d89</value>
+      <webElementGuid>730f12f2-4cdb-4c06-bdc4-7de58cddfbd5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'province-select']</value>
+      <webElementGuid>5457dbd1-489a-40fb-b3a6-a0f7015fce6e</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'province-select']</value>
+      <webElementGuid>e46b804c-1d17-4c0a-ab07-039b9376dca9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@id = 'province-select' and @name = 'tinh_tp' and (text() = '
+                    -- Chọn Tỉnh/Thành phố --
+                ' or . = '
+                    -- Chọn Tỉnh/Thành phố --
+                ')]</value>
+      <webElementGuid>4cf21cd3-3bc8-40a3-baa3-215b9b6435db</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

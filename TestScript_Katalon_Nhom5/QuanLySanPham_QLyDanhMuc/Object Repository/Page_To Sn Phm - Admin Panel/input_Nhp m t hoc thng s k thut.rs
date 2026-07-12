@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_Nhp m t hoc thng s k thut</name>
+   <tag></tag>
+   <elementGuidId>1c2f7035-96be-46c6-ac83-4594daa35055</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#mo_ta</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'mo_ta']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:attr=[placeholder=&quot;Nhập mô tả hoặc thông số kỹ thuật...&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>a7d153d6-aaa5-4258-abbb-cb150669f2de</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>form-control modern-input</value>
+      <webElementGuid>17ddaae7-17c2-427a-985b-885ad15f653a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>mo_ta</value>
+      <webElementGuid>d39bf0e2-693d-4193-b8e9-702a21e993e3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>mo_ta</value>
+      <webElementGuid>b668f3a5-3a7e-44e5-9ba0-42ca55938dd8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>placeholder</name>
+      <type>Main</type>
+      <value>Nhập mô tả hoặc thông số kỹ thuật...</value>
+      <webElementGuid>2e426c8d-3c25-4ad7-9788-f66a96772517</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>text</value>
+      <webElementGuid>06f1a931-c20f-4f82-ba1e-907de708f19d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-b2b261ebaa950d189e8c5ba031a22757</value>
+      <webElementGuid>7b51e065-9928-4514-9d27-9883d054aab2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'mo_ta']</value>
+      <webElementGuid>ec486e55-ae38-42dc-b609-b90d49781ae0</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'mo_ta']</value>
+      <webElementGuid>c7150617-d07b-4823-8643-85c3d6f13c45</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@id = 'mo_ta' and @name = 'mo_ta' and @placeholder = 'Nhập mô tả hoặc thông số kỹ thuật...' and @type = 'text']</value>
+      <webElementGuid>e82ec4e8-76ca-47d1-b2f9-b94e93dea4b6</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

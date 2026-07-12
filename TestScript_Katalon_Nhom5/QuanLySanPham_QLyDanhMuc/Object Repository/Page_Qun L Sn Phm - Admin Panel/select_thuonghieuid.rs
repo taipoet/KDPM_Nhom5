@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_thuonghieuid</name>
+   <tag></tag>
+   <elementGuidId>f7d37b61-5030-4f5b-83a2-ed8d3cf17737</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@id = 'thuonghieuid' and @name = 'thuonghieuid' and (text() = 'Tất cả thương hiệu
+ASUS
+MSI
+Apple
+Logitech
+Acer
+Dell
+Lenovo
+HP
+' or . = 'Tất cả thương hiệu
+ASUS
+MSI
+Apple
+Logitech
+Acer
+Dell
+Lenovo
+HP
+')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#thuonghieuid</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'thuonghieuid']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>#thuonghieuid</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>3d0220e3-807d-4adc-9806-c1440303f6bb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>form-control modern-input</value>
+      <webElementGuid>bb2286d0-6ff0-4289-b18e-ba9f845e4c13</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>thuonghieuid</value>
+      <webElementGuid>7fe1860b-7a32-4df0-939f-35c63d6b2c79</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>thuonghieuid</value>
+      <webElementGuid>e2078b6d-4c9b-4073-b23b-3c7af5c60748</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Tất cả thương hiệu
+ASUS
+MSI
+Apple
+Logitech
+Acer
+Dell
+Lenovo
+HP
+</value>
+      <webElementGuid>f6daa885-6771-495b-9d60-2111598296c4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-cacdf8664e03cc3437299359398c733e</value>
+      <webElementGuid>49279fd8-feec-4fdf-b647-7fff46e61806</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'thuonghieuid']</value>
+      <webElementGuid>febe6a20-285d-48d4-8f2b-5bb69eaada3c</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'thuonghieuid']</value>
+      <webElementGuid>9c5e0aa0-fe51-4e2d-95c4-dd084a656582</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@id = 'thuonghieuid' and @name = 'thuonghieuid' and (text() = 'Tất cả thương hiệu
+ASUS
+MSI
+Apple
+Logitech
+Acer
+Dell
+Lenovo
+HP
+' or . = 'Tất cả thương hiệu
+ASUS
+MSI
+Apple
+Logitech
+Acer
+Dell
+Lenovo
+HP
+')]</value>
+      <webElementGuid>6ceedbd1-d725-4106-9405-86b9f3115e9f</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_thuong_hieu_id</name>
+   <tag></tag>
+   <elementGuidId>14fe392e-e072-4288-a622-12298ec0601e</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#thuong_hieu_id</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'thuong_hieu_id']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>#thuong_hieu_id</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>9040b6ea-3430-47b1-82a3-d2f00cf1c0b2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>form-control modern-input</value>
+      <webElementGuid>7c35cdae-742b-4bef-9a3e-dca90f29c965</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-val</name>
+      <type>Main</type>
+      <value>true</value>
+      <webElementGuid>dcfdad68-9bb0-401e-bda4-67d0c51ed07a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-val-number</name>
+      <type>Main</type>
+      <value>The field thuong_hieu_id must be a number.</value>
+      <webElementGuid>c9b473ab-115a-4012-a7c2-355b073bd842</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-val-required</name>
+      <type>Main</type>
+      <value>The thuong_hieu_id field is required.</value>
+      <webElementGuid>d4d3e213-6f10-4af0-9cd7-f8b2f99fbf57</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>thuong_hieu_id</value>
+      <webElementGuid>a2086a17-ce1b-42bd-bddb-c8f724879920</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>thuong_hieu_id</value>
+      <webElementGuid>00194056-ae63-40a5-b935-e51c3bc21ea2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Chọn Thương Hiệu
+ASUS
+MSI
+Apple
+Logitech
+Acer
+Dell
+Lenovo
+HP
+</value>
+      <webElementGuid>f144c249-b614-435f-abe8-99e3808dfaa1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-be88f6b9caf5c01d412f468de580c29f</value>
+      <webElementGuid>f734dee1-7076-46a8-b946-02b8d6a381f8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'thuong_hieu_id']</value>
+      <webElementGuid>93ca7b50-86c4-4bec-b799-f455e1560490</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'thuong_hieu_id']</value>
+      <webElementGuid>1351c41f-c0d7-4e0e-932a-b57527daa22a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@id = 'thuong_hieu_id' and @name = 'thuong_hieu_id' and (text() = 'Chọn Thương Hiệu
+ASUS
+MSI
+Apple
+Logitech
+Acer
+Dell
+Lenovo
+HP
+' or . = 'Chọn Thương Hiệu
+ASUS
+MSI
+Apple
+Logitech
+Acer
+Dell
+Lenovo
+HP
+')]</value>
+      <webElementGuid>d046ba54-9719-45af-86df-43b57bc119db</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

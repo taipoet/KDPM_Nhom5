@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Khuyn mi</name>
+   <tag></tag>
+   <elementGuidId>17fd63a5-e247-4504-b81a-505203d1dc81</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@href = '#promo']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[href=&quot;\#promo&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>6463621a-8371-4d9b-8f23-df6b603516a4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>nav-link px-3 fs-5 fw-semibold text-dark</value>
+      <webElementGuid>be30dd56-2115-47e0-b247-357c0bed9f54</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>#promo</value>
+      <webElementGuid>792ba7ea-53ca-4291-a151-ae522ff0dc61</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Khuyến mãi</value>
+      <webElementGuid>1e41967f-f5c5-4ed3-a53d-4c091ce7a97c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-1ce3fe08d801e6a9f7bfd55a864ca1bb</value>
+      <webElementGuid>15941ee2-5ee5-47ec-b04b-b8495a651db1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@href = '#promo']</value>
+      <webElementGuid>f220ceef-3f22-4e55-af5f-716a3306d28f</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@href = '#promo']</value>
+      <webElementGuid>2d2646d9-a896-40fb-9bdb-5b7d63b1ae22</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '#promo' and (text() = 'Khuyến mãi' or . = 'Khuyến mãi')]</value>
+      <webElementGuid>e094c34a-32c0-499c-bb14-66d8141a477f</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

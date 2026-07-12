@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>img_DQ-ZONE</name>
+   <tag></tag>
+   <elementGuidId>450e3a31-6ce8-4268-9c54-ffeb8e4edcae</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@src = '/Images/logo/logo.png' and @alt = 'DQ-ZONE']</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@alt = 'DQ-ZONE']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[alt=&quot;DQ-ZONE&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=link[name=&quot;DQ-ZONE&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>img</value>
+      <webElementGuid>d584910d-f5f3-4566-920a-0893f9b5591c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>src</name>
+      <type>Main</type>
+      <value>/Images/logo/logo.png</value>
+      <webElementGuid>46170ece-130c-4379-82da-b2e962b810e8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>alt</name>
+      <type>Main</type>
+      <value>DQ-ZONE</value>
+      <webElementGuid>a3060c6d-ab43-437f-b699-a6d65958c8d5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-5945effcbb1d83005c7735b27752ce73</value>
+      <webElementGuid>9b6fa078-ac05-49b0-8628-c21feac58a25</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@alt = 'DQ-ZONE']</value>
+      <webElementGuid>2fe81572-bdca-453b-8ed1-388ad8eb59f3</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@alt = 'DQ-ZONE']</value>
+      <webElementGuid>1c123fd1-5cc7-47be-a5a3-d8e74264f61b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//img[@src = '/Images/logo/logo.png' and @alt = 'DQ-ZONE']</value>
+      <webElementGuid>6b05e435-ef5b-4532-9561-0f514fdbb68d</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

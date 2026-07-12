@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestSuiteEntity>
+   <description></description>
+   <name>TC_REG_01-08</name>
+   <tag></tag>
+   <isRerun>false</isRerun>
+   <mailRecipient></mailRecipient>
+   <numberOfRerun>0</numberOfRerun>
+   <pageLoadTimeout>10</pageLoadTimeout>
+   <pageLoadTimeoutDefault>true</pageLoadTimeoutDefault>
+   <rerunFailedTestCasesOnly>false</rerunFailedTestCasesOnly>
+   <rerunImmediately>false</rerunImmediately>
+   <testSuiteGuid>569521e1-1c0c-4e47-ad74-512373b1594a</testSuiteGuid>
+   <testCaseLink>
+      <guid>5d931d24-d8a7-42b5-902a-bb39457066f1</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/Bat trinh duyet_Dangky</testCaseId>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
+   </testCaseLink>
+   <testCaseLink>
+      <guid>28a36b2f-b1eb-48c9-997f-9276e0355bb3</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <iterationNameVariable>
+         <defaultValue>''</defaultValue>
+         <description></description>
+         <id>9b33efa5-c618-41d7-85e5-67a1eb303cea</id>
+         <masked>false</masked>
+         <name>Hoten</name>
+      </iterationNameVariable>
+      <testCaseId>Test Cases/TC_REG_</testCaseId>
+      <testDataLink>
+         <combinationType>MANY</combinationType>
+         <id>b4cb9934-a6e5-4aab-b621-ca9aa0f49542</id>
+         <iterationEntity>
+            <iterationType>ALL</iterationType>
+            <value></value>
+         </iterationEntity>
+         <testDataId>Data Files/Data_DangKy</testDataId>
+      </testDataLink>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId>b4cb9934-a6e5-4aab-b621-ca9aa0f49542</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>Hoten</value>
+         <variableId>9b33efa5-c618-41d7-85e5-67a1eb303cea</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>b4cb9934-a6e5-4aab-b621-ca9aa0f49542</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>Email</value>
+         <variableId>01848e95-3a37-4027-878f-f03a0b7b2b16</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>b4cb9934-a6e5-4aab-b621-ca9aa0f49542</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>SDT</value>
+         <variableId>fcb34d18-f294-4b33-be2c-384ba54e1d6f</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>b4cb9934-a6e5-4aab-b621-ca9aa0f49542</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>Pass</value>
+         <variableId>7453f19f-9861-43c2-b7a6-fafda6e66903</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>b4cb9934-a6e5-4aab-b621-ca9aa0f49542</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>PassNhaplai</value>
+         <variableId>c3ef788b-32a8-41f1-8ccf-f5bdacfd7888</variableId>
+      </variableLink>
+   </testCaseLink>
+   <testCaseLink>
+      <guid>51eb4fcd-b2a3-4975-bd7e-54016b30501e</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/Dong trinh duyet</testCaseId>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
+   </testCaseLink>
+</TestSuiteEntity>

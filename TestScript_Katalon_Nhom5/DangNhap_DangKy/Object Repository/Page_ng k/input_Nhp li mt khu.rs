@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_Nhp li mt khu</name>
+   <tag></tag>
+   <elementGuidId>44ac7863-00a7-4492-9d81-a96021ae1625</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@id = 'RePassword' and @name = 'RePassword' and @placeholder = 'Nhập lại mật khẩu' and @type = 'password']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#RePassword</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'RePassword']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>ac8c12bd-66bd-4ee9-96d9-1372718aa5a2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>form-control</value>
+      <webElementGuid>93efabcf-52fc-4c63-932a-f7a2d0e2a5ed</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-val</name>
+      <type>Main</type>
+      <value>true</value>
+      <webElementGuid>cdcb1c7b-f8dd-441b-a76f-2a5ba2a3e583</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-val-equalto</name>
+      <type>Main</type>
+      <value>'Nhập lại mật khẩu' and 'Mật khẩu' do not match.</value>
+      <webElementGuid>22c1b812-5131-4353-b053-3dbcc54131b9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-val-equalto-other</name>
+      <type>Main</type>
+      <value>*.Password</value>
+      <webElementGuid>e864e2e6-ae24-429f-a2fd-dbf852c3ba77</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-val-required</name>
+      <type>Main</type>
+      <value>Vui lòng nhập lại mật khẩu</value>
+      <webElementGuid>d9d76bdc-14e9-41c4-9d63-e61c19f1c05b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>RePassword</value>
+      <webElementGuid>6d742bd1-45fe-43f6-ae2c-1c33b6abbf8a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>RePassword</value>
+      <webElementGuid>9f70f62f-95c1-4922-91d7-f614892d087c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>placeholder</name>
+      <type>Main</type>
+      <value>Nhập lại mật khẩu</value>
+      <webElementGuid>93cc41a2-605f-410d-9a16-8ac54c35cfad</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>password</value>
+      <webElementGuid>9dfe4748-12b4-4c1f-b818-c66bc06dbc56</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-8b9205460fada44b14f1e015733b146c</value>
+      <webElementGuid>efce6c5f-7ef7-4b63-94a1-bd0f3d949a81</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'RePassword']</value>
+      <webElementGuid>5fe6de3b-5b04-4d5c-8a05-45908b240cc6</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'RePassword']</value>
+      <webElementGuid>10dd37fc-bd9c-4a33-94d5-57311b7c69d7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@id = 'RePassword' and @name = 'RePassword' and @placeholder = 'Nhập lại mật khẩu' and @type = 'password']</value>
+      <webElementGuid>cb3db9fb-9d26-4777-a5f6-a32cffbf44d3</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

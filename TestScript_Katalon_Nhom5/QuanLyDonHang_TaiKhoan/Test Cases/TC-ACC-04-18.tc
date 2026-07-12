@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>TC-TESTDATA</description>
+   <name>TC-ACC-04-18</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>65c279c3-91ec-4aa1-9ee0-0e4405fa28d6</testCaseGuid>
+</TestCaseEntity>

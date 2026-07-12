@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>del_23,000,000 VN</name>
+   <tag></tag>
+   <elementGuidId>d30ed516-376f-43f3-a572-8bb7e7f1bc93</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>del</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//del</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>del</value>
+      <webElementGuid>c7031d81-07c2-412e-ac2d-a209413bc8fb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>23,000,000 VNĐ</value>
+      <webElementGuid>6ec3eeb7-48d4-4a2a-90cb-f17adb77f3ef</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-4c0d7f0c704caeee5f14386489fe36e8</value>
+      <webElementGuid>4e77d60f-1d81-49bf-afec-0accfce0931e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//del</value>
+      <webElementGuid>5655d394-744b-4642-bdb3-0e6e557f33df</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//del</value>
+      <webElementGuid>48614fd0-e707-4864-9dda-d67693a8e49d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//del[(text() = '23,000,000 VNĐ' or . = '23,000,000 VNĐ')]</value>
+      <webElementGuid>2633839e-1281-4d93-ad9a-e5ac0ab85d57</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

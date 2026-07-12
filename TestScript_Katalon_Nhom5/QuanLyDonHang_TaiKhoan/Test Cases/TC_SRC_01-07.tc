@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>VALIDATE</description>
+   <name>TC_SRC_01-07</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>22225fa3-95e3-47cc-a98b-b0dd676a1a42</testCaseGuid>
+</TestCaseEntity>

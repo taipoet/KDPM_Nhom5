@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_Tt c Laptop_searchten</name>
+   <tag></tag>
+   <elementGuidId>a008ec08-1038-4004-96ef-f345e5b48f80</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//input[@name='searchten']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>input[name=&quot;searchten&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>6ba413f9-4ef3-44f2-9b02-5e5dea220b87</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>text</value>
+      <webElementGuid>7902857b-088f-4bf1-bb4a-af69d4027a69</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>searchten</value>
+      <webElementGuid>09c09997-1489-4af3-817f-5185885dc129</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>form-control form-control-sm w-auto px-3 py-2</value>
+      <webElementGuid>606610a8-1945-447b-858f-cd9cac00b998</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>placeholder</name>
+      <type>Main</type>
+      <value>Tìm laptop...</value>
+      <webElementGuid>499726ae-e1bd-4506-a218-43883e019096</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[1]/body[@class=&quot;d-flex flex-column min-vh-100&quot;]/div[@class=&quot;container body-content py-3&quot;]/main[@class=&quot;container py-4&quot;]/div[@class=&quot;d-flex align-items-center gap-2 mb-3&quot;]/form[@class=&quot;d-flex align-items-center gap-2&quot;]/input[@class=&quot;form-control form-control-sm w-auto px-3 py-2&quot;]</value>
+      <webElementGuid>ebd2dd4b-16f0-4bbf-8f30-257ee8442cfc</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//input[@name='searchten']</value>
+      <webElementGuid>779e4f10-dfb3-4017-8c84-e66ce1bfb72c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//input</value>
+      <webElementGuid>fb6030a2-29db-452f-a46b-b88cfc2fbd81</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@type = 'text' and @name = 'searchten' and @placeholder = 'Tìm laptop...']</value>
+      <webElementGuid>3d44885d-44ad-4973-b7c8-ee12544b5a15</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

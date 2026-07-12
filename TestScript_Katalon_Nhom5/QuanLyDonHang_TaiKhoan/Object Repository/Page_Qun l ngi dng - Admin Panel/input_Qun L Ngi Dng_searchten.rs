@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_Qun L Ngi Dng_searchten</name>
+   <tag></tag>
+   <elementGuidId>f4184e29-4c10-4baa-af40-93717dcc5235</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//input[@name='searchten']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>input[name=&quot;searchten&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>65ccb1e2-ad7c-47b7-828f-82cd55cad531</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>text</value>
+      <webElementGuid>fb6241d4-fc41-4747-a779-fc8f44a3ddcc</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>searchten</value>
+      <webElementGuid>1f635729-c5cb-4505-a3fa-d4a0cf16a122</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>form-control modern-input</value>
+      <webElementGuid>5bfeefe4-8b4f-481f-84ce-b90969c9c562</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>placeholder</name>
+      <type>Main</type>
+      <value>Nhập tên cần tìm...</value>
+      <webElementGuid>4b2e62cf-f46f-42a0-9b7e-5da97114f332</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[1]/body[1]/div[@class=&quot;container mt-4&quot;]/div[@class=&quot;container admin-container&quot;]/div[@class=&quot;toolbar-section&quot;]/form[@class=&quot;form-inline flex-grow-1&quot;]/div[@class=&quot;d-flex flex-wrap gap-2 align-items-center&quot;]/div[@class=&quot;form-group mr-2 mb-2 mb-md-0&quot;]/input[@class=&quot;form-control modern-input&quot;]</value>
+      <webElementGuid>ccbdec43-d73e-41a9-9709-4de328fa56da</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//input[@name='searchten']</value>
+      <webElementGuid>c34fe07c-6c6c-42c1-a060-7462f70bf216</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//input</value>
+      <webElementGuid>22dbd7a2-20c8-47e3-9fb2-f9def1f04f86</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@type = 'text' and @name = 'searchten' and @placeholder = 'Nhập tên cần tìm...']</value>
+      <webElementGuid>1869c403-fb5d-4c08-a6c2-466d887c2bd1</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

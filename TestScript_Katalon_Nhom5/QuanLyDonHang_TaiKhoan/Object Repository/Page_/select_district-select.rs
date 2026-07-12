@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_district-select</name>
+   <tag></tag>
+   <elementGuidId>3d94202d-d406-4640-87a6-d0467846efed</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'district-select']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#district-select</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>#district-select</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>df289228-86ef-4bfa-8608-b22fd70db05f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>district-select</value>
+      <webElementGuid>9467335b-29d0-4b4c-aefe-f8016f6b541f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>quan_huyen</value>
+      <webElementGuid>de74583e-897b-4d91-8ed6-901cc7b515da</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>form-control</value>
+      <webElementGuid>ee2f01ad-3bf7-402b-8ee1-b7292db8775f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                    -- Chọn Quận/Huyện --
+                </value>
+      <webElementGuid>1635b043-e958-49bb-8bfe-d15e7b74cf7b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-b47b78562414ace19075cca875980626</value>
+      <webElementGuid>ecefdda8-c7b2-4e94-afd9-b6967103aaa4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'district-select']</value>
+      <webElementGuid>c1fa90fc-366f-410c-bd60-a73d0d31453b</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'district-select']</value>
+      <webElementGuid>11e37079-9831-4e2d-9bb4-37c93e4a5c1b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@id = 'district-select' and @name = 'quan_huyen' and (text() = '
+                    -- Chọn Quận/Huyện --
+                ' or . = '
+                    -- Chọn Quận/Huyện --
+                ')]</value>
+      <webElementGuid>9c7b3056-a6c8-4f00-a47e-630a169b217d</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

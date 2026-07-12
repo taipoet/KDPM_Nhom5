@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>img_Hnh nh sn phm Sn phm Test2</name>
+   <tag></tag>
+   <elementGuidId>a1755c7f-a4aa-4d6a-a31e-1c7a6bae067d</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.img-fluid</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' img-fluid ')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>img</value>
+      <webElementGuid>508e9ec7-b935-458c-adcb-6c56c6402fbc</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>src</name>
+      <type>Main</type>
+      <value>/Images/Products/Tra-sua-tran-chau-Mixue-Pearl-Milk-Tea_e8e1a671-f212-49b6-a618-4e4b53ce4c8c.png</value>
+      <webElementGuid>524610b8-2cc1-47e5-bdca-8a949e6dffe0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>alt</name>
+      <type>Main</type>
+      <value>Hình ảnh sản phẩm Sản phẩm Test2</value>
+      <webElementGuid>b7b80728-1086-4624-9a1c-5d2274aee25d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>img-fluid</value>
+      <webElementGuid>7a27dfb7-6b27-4401-85c8-22618d08e4f9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-d5bcf8ab25ef831ddd83c1ced1902a36</value>
+      <webElementGuid>3281e45e-7615-4ca4-b9a9-e6f121fd688b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' img-fluid ')]</value>
+      <webElementGuid>536844a7-0576-4514-af7a-d245c98dfcae</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' img-fluid ')]</value>
+      <webElementGuid>c9c0b60c-dd6f-4ecf-a075-73ff1f07891a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//img[@src = '/Images/Products/Tra-sua-tran-chau-Mixue-Pearl-Milk-Tea_e8e1a671-f212-49b6-a618-4e4b53ce4c8c.png' and @alt = 'Hình ảnh sản phẩm Sản phẩm Test2']</value>
+      <webElementGuid>fe451b35-9f26-41dc-aa34-cdf5e3a9bea6</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

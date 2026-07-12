@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Sa</name>
+   <tag></tag>
+   <elementGuidId>7cb59806-2bec-4f6c-80fb-9b15308b7d29</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[contains(text(), '${email}')]/ancestor::tr//a[contains(., 'Sửa')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>a.btn.btn-sm-modern.btn-edit</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>db9e2a5f-4e93-47e3-9d17-e7b8e4d64086</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>/Admin/NguoiDung/Edit/1</value>
+      <webElementGuid>1732ff53-38a6-42b4-87cd-635019d2b998</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>btn btn-sm-modern btn-edit</value>
+      <webElementGuid>4e7e59e7-5587-425a-83ae-377c07530d1b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                                         Sửa
+                                    </value>
+      <webElementGuid>ad46d1a6-7e5b-4fdf-80f4-6784807fa389</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[1]/body[1]/div[@class=&quot;container mt-4&quot;]/div[@class=&quot;container admin-container&quot;]/div[@class=&quot;list-card&quot;]/div[@class=&quot;table-responsive&quot;]/table[@class=&quot;table table-modern&quot;]/tbody[1]/tr[1]/td[6]/div[@class=&quot;action-links&quot;]/a[@class=&quot;btn btn-sm-modern btn-edit&quot;]</value>
+      <webElementGuid>806708ec-0053-4d47-b86b-1d14f0439e91</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='admin'])[1]/following::a[1]</value>
+      <webElementGuid>63a3f51d-cfb2-4ca8-9594-f423d98d89e2</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='••••••••'])[1]/following::a[1]</value>
+      <webElementGuid>34354cf6-1115-44af-ab5d-1c6ffd7c5c78</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Nguyễn Văn A'])[1]/preceding::a[2]</value>
+      <webElementGuid>b8565e13-3840-43ad-b3a2-f3b3c5304676</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='••••••••'])[2]/preceding::a[2]</value>
+      <webElementGuid>d43b6dfc-6208-4563-8e7a-0cd62a468614</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Sửa']/parent::*</value>
+      <webElementGuid>537e5420-a4d2-4e85-a35e-6de9dae31df0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:href</name>
+      <type>Main</type>
+      <value>//a[contains(@href, '/Admin/NguoiDung/Edit/1')]</value>
+      <webElementGuid>bb907e5b-5d63-4a0f-a012-2b5e05d3495f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//td[6]/div/a</value>
+      <webElementGuid>5ebeebb4-9db4-43e4-bf5a-ea0c017e8866</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '/Admin/NguoiDung/Edit/1' and (text() = '
+                                         Sửa
+                                    ' or . = '
+                                         Sửa
+                                    ')]</value>
+      <webElementGuid>3a972b14-d5d3-4029-a009-22cebda359b0</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

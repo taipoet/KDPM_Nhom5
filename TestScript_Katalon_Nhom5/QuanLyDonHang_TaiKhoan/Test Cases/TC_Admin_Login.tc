@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>dang nhap voi tk &quot; admin@gmail.com mk &quot; &quot;</description>
+   <name>TC_Admin_Login</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f79ca7f5-6c72-4690-afb6-827d449e5997</testCaseGuid>
+</TestCaseEntity>

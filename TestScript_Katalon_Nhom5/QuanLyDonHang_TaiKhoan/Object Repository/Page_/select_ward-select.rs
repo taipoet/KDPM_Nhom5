@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_ward-select</name>
+   <tag></tag>
+   <elementGuidId>e46d94bd-e3dd-454c-b24b-f5d915d6b5d0</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'ward-select']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#ward-select</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>#ward-select</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>3e8f685c-35d8-48e8-898c-a1566dda4a14</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>ward-select</value>
+      <webElementGuid>4c3a50c8-74c5-4c0d-908c-c9e9f899d4a6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>phuong_xa</value>
+      <webElementGuid>68a89f21-57f9-4e3f-b0c4-5003de2cddc8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>form-control</value>
+      <webElementGuid>01d50013-9e45-46d4-a5a4-e0ef947aef6c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                    -- Chọn Phường/Xã --
+                </value>
+      <webElementGuid>8aaa7d82-a17c-451c-b776-4b0719de6a7a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-0fbaa778886a965ae557fd4820b0ad80</value>
+      <webElementGuid>4ef38741-aca8-4727-aca6-eb022577114e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'ward-select']</value>
+      <webElementGuid>33d8baaa-283a-49d6-8776-0fa9e970dff8</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'ward-select']</value>
+      <webElementGuid>b3c85398-41e4-47cb-bc90-2c127672b3fb</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@id = 'ward-select' and @name = 'phuong_xa' and (text() = '
+                    -- Chọn Phường/Xã --
+                ' or . = '
+                    -- Chọn Phường/Xã --
+                ')]</value>
+      <webElementGuid>81301afe-46b0-4169-a04b-137bb6c2f8c4</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

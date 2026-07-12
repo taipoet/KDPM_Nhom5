@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>td_DQZ-2026-04-19-092552</name>
+   <tag></tag>
+   <elementGuidId>4d13f84d-0363-48a3-9eb1-e3f506714833</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>tr:nth-child(16) td:nth-child(3)</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[(name() = 'tr') and (position() = 16)]//*[(name() = 'td') and (position() = 3)]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>td</value>
+      <webElementGuid>6d22c26f-7323-434d-a015-35aaf1bfe143</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                DQZ-2026-04-19-092552
+            </value>
+      <webElementGuid>4c551abc-02f9-4d5f-8886-3aeb9999e3d7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-7cc72b7c38508d9a84b76091eefd391f</value>
+      <webElementGuid>6ecd6131-6977-41c7-bd85-5a1555620abe</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[(name() = 'tr') and (position() = 16)]//*[(name() = 'td') and (position() = 3)]</value>
+      <webElementGuid>9f2de4ce-f3e0-4fc8-b243-e2b3019ec2b2</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[(name() = 'tr') and (position() = 16)]//*[(name() = 'td') and (position() = 3)]</value>
+      <webElementGuid>4e06e1c0-0a2d-4e76-803b-b380962c982c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//td[(text() = '
+                DQZ-2026-04-19-092552
+            ' or . = '
+                DQZ-2026-04-19-092552
+            ')]</value>
+      <webElementGuid>271bfaa9-81c6-4a04-867d-d37545b49bad</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

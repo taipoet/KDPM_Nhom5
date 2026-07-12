@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_Nhp s nh, tn ng, thn xm</name>
+   <tag></tag>
+   <elementGuidId>ba670957-4efe-4347-b59c-0fa63e0160bb</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@type = 'text' and @name = 'dia_chi_chi_tiet' and @placeholder = 'Nhập số nhà, tên đường, thôn xóm...']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>[name=&quot;dia_chi_chi_tiet&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@name = 'dia_chi_chi_tiet']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>79cd85ae-f975-4692-8f47-705e3fdb3c08</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>text</value>
+      <webElementGuid>2debfbd1-7703-4d79-80ba-d7d0fb165229</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>dia_chi_chi_tiet</value>
+      <webElementGuid>74a81a05-b9c4-4d10-ad7a-7ba26c4ea9b4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>form-control</value>
+      <webElementGuid>1ea656e1-6bd1-4c90-9558-4978199d0810</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>placeholder</name>
+      <type>Main</type>
+      <value>Nhập số nhà, tên đường, thôn xóm...</value>
+      <webElementGuid>3893b370-bf50-4e42-be0f-dc4e527bfccd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-f67c79cc9be449922da11ad6d30192ea</value>
+      <webElementGuid>c9729ac1-42a3-4b52-8009-d0af984cf9a2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@name = 'dia_chi_chi_tiet']</value>
+      <webElementGuid>d6929920-7eb6-4900-ad84-f17c75387fb6</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@name = 'dia_chi_chi_tiet']</value>
+      <webElementGuid>b8176bf3-01b3-4a3d-8920-756a670e6414</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@type = 'text' and @name = 'dia_chi_chi_tiet' and @placeholder = 'Nhập số nhà, tên đường, thôn xóm...']</value>
+      <webElementGuid>36127e9b-0005-46e2-b1fe-cc42fc77d73d</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
